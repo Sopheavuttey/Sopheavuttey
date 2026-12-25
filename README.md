@@ -13,7 +13,7 @@ I am a university student study about computer science. I am currently exploring
 - AI Chatbots: ChatGPT, Gemini, Claude, and Perplexity for research, brainstorming, and learning.
 - NotebookLM: For sources preview.
 ## Contact
-Email: vithsopheavuttey@gmail.com
+https://github.com/SopheaVuttey/SopheaVuttey
   
 <!--
 **Sopheavuttey/Sopheavuttey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
